@@ -12,7 +12,8 @@ Opdrachtgever: Q42 i.s.m. Teylers Museum
 [Design Rationale](...)  
 [Figma design](...)  
 
-### Content 
+### Directus API Endpoints
+... 
 
 
 
