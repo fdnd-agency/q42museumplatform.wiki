@@ -1,11 +1,13 @@
 # Q42 Museumplatform 
 Opdrachtgever: Q42 i.s.m. Teylers Museum
 
-...
+Frans Hals Museum, Teylers Museum en Q42 hebben een nieuw platform gelanceerd voor het ontwikkelen van museumwebsites. Het initiatief biedt musea de infrastructuur om gebruiksvriendelijke websites te bouwen en kennis uit te wisselen over digitale innovaties.
 
 > "Our ambition is to work with other museums to truly bring about innovation in the digital development of museum websites." Paul Stork, business director Frans Hals Museum
 
-**Design challenge: Ontwerp en ontwikkel componenten voor het Museumplatform van Q42**
+In sprint 12: Proof of Concept zijn prototypes gebouwd van een nieuwe functionaliteit; een quiz gecombineerd met een tijdlijn. Dit componenten en andere componenten gaan we doorontwikkelen.
+
+**Design challenge: Ontwerp en ontwikkel nieuwe componenten voor het Museumplatform van Q42**
 
 ## Resources
 
