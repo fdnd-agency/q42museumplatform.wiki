@@ -3,6 +3,8 @@ Opdrachtgever: Q42 i.s.m. Teylers Museum
 
 ...
 
+> "Our ambition is to work with other museums to truly bring about innovation in the digital development of museum websites." Paul Stork, business director Frans Hals Museum
+
 **Design challenge: Ontwerp en ontwikkel componenten voor het Museumplatform van Q42**
 
 ## Resources
