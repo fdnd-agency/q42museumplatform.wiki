@@ -24,7 +24,6 @@ In sprint 12: Proof of Concept zijn prototypes gebouwd van een nieuwe functional
 * Isaac:[Repo](https://github.com/IsaacEswa/proof-of-concept), [Prototype](https://proof-of-concept-vdfp.onrender.com/)
 * Mathijs: [Repo](https://github.com/MathijsN/proof-of-concept), [Prototype](https://proof-of-concept-mn6a.onrender.com/)
 * Seb: [Repo](https://github.com/SebBastiaans/proof-of-concept), [Prototype](https://proof-of-concept-p8tg.onrender.com/)
-* Jamie: [Repo](https://github.com/.../proof-of-concept), [Prototype](...)
 
 
 
