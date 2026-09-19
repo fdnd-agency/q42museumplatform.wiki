@@ -5,7 +5,7 @@ Frans Hals Museum, Teylers Museum en Q42 hebben een nieuw platform gelanceerd vo
 
 > "Our ambition is to work with other museums to truly bring about innovation in the digital development of museum websites." Paul Stork, business director Frans Hals Museum
 
-In sprint 12: Proof of Concept zijn prototypes gebouwd van een nieuwe functionaliteit; een quiz gecombineerd met een tijdlijn. Dit componenten en andere componenten gaan we doorontwikkelen.
+In sprint 12: Proof of Concept zijn prototypes gebouwd van een nieuwe functionaliteit; een quiz gecombineerd met een tijdlijn. Dit component en andere componenten gaan we doorontwikkelen.
 
 **Design challenge: Ontwerp en ontwikkel nieuwe componenten voor het Museumplatform van Q42**
 
