@@ -11,11 +11,6 @@ In sprint 12: Proof of Concept zijn prototypes gebouwd van een nieuwe functional
 
 ## Resources
 
-### Design
-
-[Design Rationale](...)  
-[Figma design](...)  
-
 ### Directus API Endpoints
 ... 
 
